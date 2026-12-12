@@ -8,3 +8,4 @@ This repository is created to practise Git and GitHub.
 - Creating repositories
 - Tracking changes
 - Managing commits
+- Download and integrate changes directly
